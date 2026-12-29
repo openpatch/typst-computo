@@ -35,7 +35,7 @@ lines that …" tasks.
 )
 ```
 
-![Code listing with line numbers and two highlighted lines](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/code.png)
+![Code listing with line numbers and two highlighted lines](docs/images/code.png)
 
 For a whole document: `#show raw.where(block: true): code-style(line-numbers: true)`.
 
@@ -71,7 +71,7 @@ attribute, `abstract: true` sets an abstract method in italics. Inside a
 #object-box("e1", class: "Ereignis", attributes: ("id = 1", "kontext = \"Haustür\""))
 ```
 
-![Class diagram with an abstract class, two subclasses and an association; an object box](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/uml.png)
+![Class diagram with an abstract class, two subclasses and an association; an object box](docs/images/uml.png)
 
 ## Arrays and grey-scale images
 
@@ -92,7 +92,7 @@ shows a one-dimensional array with its indices.
 )
 ```
 
-![A grey-scale grid with marked cells and indices, an empty grid and a one-dimensional array](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/grids.png)
+![A grey-scale grid with marked cells and indices, an empty grid and a one-dimensional array](docs/images/grids.png)
 
 ## Spreadsheets and trace tables
 
@@ -115,7 +115,7 @@ rows, `line-column` adds the program line of each step.
 )
 ```
 
-![A spreadsheet excerpt and a trace table with two filled and three empty rows](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/tables.png)
+![A spreadsheet excerpt and a trace table with two filled and three empty rows](docs/images/tables.png)
 
 ## Stacks and queues
 
@@ -134,7 +134,7 @@ classes `Stack` and `Queue` of the German Abitur, and highlight elements.
 )
 ```
 
-![A stack with C on top and a queue from Anna to Cem](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/stack-queue.png)
+![A stack with C on top and a queue from Anna to Cem](docs/images/stack-queue.png)
 
 ## Linked lists
 
@@ -150,7 +150,7 @@ listed together. An empty list shows every reference pointing to `null`.
 #linked-list((), pointers: (head: none, tail: none))
 ```
 
-![A linked list with head and tail and a highlighted node; an empty list](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/list.png)
+![A linked list with head and tail and a highlighted node; an empty list](docs/images/list.png)
 
 ## Binary trees
 
@@ -172,7 +172,7 @@ binary search tree from an insertion order; `preorder`, `inorder` and
 Inorder: #inorder(t).map(str).join(", ")
 ```
 
-![A binary search tree and an expression tree with empty subtrees](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/tree.png)
+![A binary search tree and an expression tree with empty subtrees](docs/images/tree.png)
 
 ## Graphs and finite automata
 
@@ -206,7 +206,7 @@ takes the same arguments and gives the transition table (sets for an NFA).
 #grid(columns: 2, gutter: 2em, align: horizon, automaton(..dfa), automaton-table(..dfa))
 ```
 
-![A weighted graph with a highlighted path, its adjacency matrix, a DFA and its transition table](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/graph.png)
+![A weighted graph with a highlighted path, its adjacency matrix, a DFA and its transition table](docs/images/graph.png)
 
 ## Flowcharts
 
@@ -228,7 +228,7 @@ single shape, e.g. for a legend.
 )
 ```
 
-![A flowchart with a loop that draws a square](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/flowchart.png)
+![A flowchart with a loop that draws a square](docs/images/flowchart.png)
 
 ## Structograms
 
@@ -262,7 +262,7 @@ sonst:
 ```)
 ````
 
-![A structogram with input, a counting loop and a branch](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/structogram.png)
+![A structogram with input, a counting loop and a branch](docs/images/structogram.png)
 
 ## ER diagrams
 
@@ -290,7 +290,7 @@ cardinality such as `"1"`, `"n"`, `"m"` or `"(0,*)"`. Lines end at the shapes.
 })
 ```
 
-![An ER diagram: Kunde bestellt Artikel, n:m, with attributes](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/er.png)
+![An ER diagram: Kunde bestellt Artikel, n:m, with attributes](docs/images/er.png)
 
 ## Turtle graphics and the IPO model
 
@@ -311,7 +311,7 @@ middle; dots, a pen path and the turtle itself are given in turtle pixels.
 #ipo-chain(([Input], [keys: 3 + 4]), ([Processing], [add]), ([Output], [display: 7]))
 ```
 
-![A turtle grid with dots, a pen path and the turtle; an IPO chain](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/turtle.png)
+![A turtle grid with dots, a pen path and the turtle; an IPO chain](docs/images/turtle.png)
 
 ## Bits, number systems and logic
 
@@ -342,7 +342,7 @@ logic gate in DIN EN 60617 style inside a `cetz.canvas`; its anchors `in-1`,
 })
 ```
 
-![Bit lamps, a place-value table, a truth table and a small circuit](https://raw.githubusercontent.com/openpatch/typst-computo/v0.1.0/docs/images/binary.png)
+![Bit lamps, a place-value table, a truth table and a small circuit](docs/images/binary.png)
 
 ## Reference
 
