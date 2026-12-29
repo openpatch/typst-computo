@@ -1,0 +1,20 @@
+{
+  "de": [
+    "eingabe(\"Zahl n\")\nergebnis = 1\nwiederhole für i = 1 bis n:\n    ergebnis = ergebnis * i\nausgabe(ergebnis)",
+    "falls x > 0 [0.7, 0.3]:\n    ausgabe(\"positiv\")\nsonst:\n    ausgabe(\"nicht positiv\")",
+    "falls x > 0:\n    y = 1",
+    "wiederhole:\n    x = x - 1\nsolange x > 0",
+    "wiederhole solange a != b:\n    falls a > b:\n        a = a - b\n    sonst:\n        b = b - a\nausgabe(a)",
+    "unterscheide farbe:\n    fall \"rot\":\n        anhalten\n    fall \"grün\":\n        fahren\n    sonst:\n        warten",
+    "unterscheide note [0.5, 0.5]:\n    fall 1:\n        ausgabe(\"sehr gut\")\n    fall 2:\n        ausgabe(\"gut\")",
+    "funktion fak(n):\n    falls n <= 1:\n        ausgabe(1)\n    sonst:\n        ausgabe(n * fak(n - 1))",
+    "versuche:\n    x = 1 / y\nfange Exception e:\n    ausgabe(\"Fehler\")",
+    "ausgabe(\"Summe: \" + s)"
+  ],
+  "en": [
+    "input(\"number n\")\nresult = 1\nrepeat for i = 1 to n:\n    result = result * i\noutput(result)",
+    "if x > 0:\n    output(\"positive\")\nelse:\n    output(\"not positive\")",
+    "repeat:\n    x = x - 1\nwhile x > 0",
+    "switch c:\n    case \"a\":\n        y = 1\n    else:\n        y = 2"
+  ]
+}

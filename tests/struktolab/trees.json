@@ -1,0 +1,540 @@
+{
+ "de": [
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "InputNode",
+    "text": "Zahl n",
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "TaskNode",
+      "text": "ergebnis = 1",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "CountLoopNode",
+        "text": "i = 1 bis n",
+        "child": {
+         "type": "InsertNode",
+         "followElement": {
+          "type": "TaskNode",
+          "text": "ergebnis = ergebnis * i",
+          "followElement": {
+           "type": "InsertNode",
+           "followElement": null
+          }
+         }
+        },
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": {
+          "type": "OutputNode",
+          "text": "ergebnis",
+          "followElement": {
+           "type": "InsertNode",
+           "followElement": null
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "BranchNode",
+    "text": "x > 0",
+    "trueChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "OutputNode",
+      "text": "positiv",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "falseChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "OutputNode",
+      "text": "nicht positiv",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    },
+    "columnWidths": [
+     0.7,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "BranchNode",
+    "text": "x > 0",
+    "trueChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "TaskNode",
+      "text": "y = 1",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "falseChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "Placeholder"
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "FootLoopNode",
+    "text": "x > 0",
+    "child": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "TaskNode",
+      "text": "x = x - 1",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "HeadLoopNode",
+    "text": "a != b",
+    "child": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "BranchNode",
+      "text": "a > b",
+      "trueChild": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "TaskNode",
+        "text": "a = a - b",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      },
+      "falseChild": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "TaskNode",
+        "text": "b = b - a",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      },
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "OutputNode",
+      "text": "a",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "CaseNode",
+    "text": "farbe",
+    "defaultOn": true,
+    "defaultNode": {
+     "type": "InsertCase",
+     "text": "Sonst",
+     "followElement": {
+      "type": "InsertNode",
+      "followElement": {
+       "type": "TaskNode",
+       "text": "warten",
+       "followElement": {
+        "type": "InsertNode",
+        "followElement": null
+       }
+      }
+     }
+    },
+    "cases": [
+     {
+      "type": "InsertCase",
+      "text": "rot",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "TaskNode",
+        "text": "anhalten",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      }
+     },
+     {
+      "type": "InsertCase",
+      "text": "grün",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "TaskNode",
+        "text": "fahren",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      }
+     }
+    ],
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "CaseNode",
+    "text": "note",
+    "defaultOn": false,
+    "defaultNode": {
+     "type": "InsertCase",
+     "text": "Sonst",
+     "followElement": {
+      "type": "InsertNode",
+      "followElement": {
+       "type": "Placeholder"
+      }
+     }
+    },
+    "cases": [
+     {
+      "type": "InsertCase",
+      "text": "1",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "OutputNode",
+        "text": "sehr gut",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      }
+     },
+     {
+      "type": "InsertCase",
+      "text": "2",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "OutputNode",
+        "text": "gut",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      }
+     }
+    ],
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    },
+    "columnWidths": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "FunctionNode",
+    "text": "fak",
+    "parameters": [
+     {
+      "pos": "0",
+      "parName": "n"
+     }
+    ],
+    "child": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "BranchNode",
+      "text": "n <= 1",
+      "trueChild": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "OutputNode",
+        "text": "1",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      },
+      "falseChild": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "OutputNode",
+        "text": "n * fak(n - 1)",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      },
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "TryCatchNode",
+    "text": "Exception e",
+    "tryChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "TaskNode",
+      "text": "x = 1 / y",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "catchChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "OutputNode",
+      "text": "Fehler",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "OutputNode",
+    "text": "\"Summe: \" + s",
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  }
+ ],
+ "en": [
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "InputNode",
+    "text": "number n",
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "TaskNode",
+      "text": "result = 1",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "CountLoopNode",
+        "text": "i = 1 to n",
+        "child": {
+         "type": "InsertNode",
+         "followElement": {
+          "type": "TaskNode",
+          "text": "result = result * i",
+          "followElement": {
+           "type": "InsertNode",
+           "followElement": null
+          }
+         }
+        },
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": {
+          "type": "OutputNode",
+          "text": "result",
+          "followElement": {
+           "type": "InsertNode",
+           "followElement": null
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "BranchNode",
+    "text": "x > 0",
+    "trueChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "OutputNode",
+      "text": "positive",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "falseChild": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "OutputNode",
+      "text": "not positive",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "FootLoopNode",
+    "text": "x > 0",
+    "child": {
+     "type": "InsertNode",
+     "followElement": {
+      "type": "TaskNode",
+      "text": "x = x - 1",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": null
+      }
+     }
+    },
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  },
+  {
+   "type": "InsertNode",
+   "followElement": {
+    "type": "CaseNode",
+    "text": "c",
+    "defaultOn": true,
+    "defaultNode": {
+     "type": "InsertCase",
+     "text": "Default",
+     "followElement": {
+      "type": "InsertNode",
+      "followElement": {
+       "type": "TaskNode",
+       "text": "y = 2",
+       "followElement": {
+        "type": "InsertNode",
+        "followElement": null
+       }
+      }
+     }
+    },
+    "cases": [
+     {
+      "type": "InsertCase",
+      "text": "a",
+      "followElement": {
+       "type": "InsertNode",
+       "followElement": {
+        "type": "TaskNode",
+        "text": "y = 1",
+        "followElement": {
+         "type": "InsertNode",
+         "followElement": null
+        }
+       }
+      }
+     }
+    ],
+    "followElement": {
+     "type": "InsertNode",
+     "followElement": null
+    }
+   }
+  }
+ ]
+}

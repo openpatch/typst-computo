@@ -1,0 +1,48 @@
+[package]
+name = "computo"
+version = "0.1.0"
+compiler = "0.14.0"
+entrypoint = "src/lib.typ"
+authors = ["Mike Barkmin <mike@barkmin.eu>"]
+license = "MIT"
+description = "Draw UML, trees, automata and structograms for CS lessons"
+repository = "https://github.com/openpatch/typst-computo"
+keywords = [
+  "computer science",
+  "school",
+  "teacher",
+  "worksheet",
+  "UML",
+  "class diagram",
+  "flowchart",
+  "linked list",
+  "stack",
+  "queue",
+  "binary tree",
+  "graph",
+  "automaton",
+  "DFA",
+  "NFA",
+  "ER diagram",
+  "structogram",
+  "Nassi-Shneiderman",
+  "Struktogramm",
+  "trace table",
+  "logic gate",
+  "truth table",
+  "binary",
+  "turtle",
+  "spreadsheet",
+  "Informatik",
+]
+categories = ["visualization", "components"]
+disciplines = ["computer-science", "education"]
+exclude = [
+  "tests",
+  "examples",
+  "docs",
+  "scripts",
+  ".github",
+  ".gitignore",
+  "*.pdf",
+]
